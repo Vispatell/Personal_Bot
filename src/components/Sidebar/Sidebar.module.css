@@ -1,0 +1,86 @@
+.sidebar {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f0f4f9;
+  padding: 10px 15px;
+}
+
+.sidebar img {
+  width: 20px;
+}
+
+.menu {
+  margin-left: 10px;
+  display: block;
+  cursor: pointer;
+}
+
+.newChat {
+  margin-top: 50px;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 15px;
+  gap: 10px;
+  background-color: #e6eaf1;
+  border-radius: 50px;
+  font-size: 14px;
+  color: grey;
+  cursor: pointer;
+}
+
+.recent {
+  display: flex;
+  flex-direction: column;
+  animation: fadIn 1.5s;
+}
+
+.recentTitle {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.recentEntry {
+  display: flex;
+  padding: 10px;
+  color: #282828;
+  align-items: start;
+  padding-right: 40px;
+  border-radius: 50px;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.recentEntry:hover {
+  background-color: #e2e6eb;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.bottomItem {
+  padding-right: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+@keyframes fadIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media(max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+
+}
